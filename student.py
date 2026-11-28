@@ -1,4 +1,4 @@
-[9:25 pm, 27/11/2026] ♡: print("VEHICLE PARKING FEE CALCULATOR")
+("VEHICLE PARKING FEE CALCULATOR")
 print("\nVEHICLE TYPES:")
 print("1. Two-wheeler")
 print("2. Four-wheeler")
@@ -6,6 +6,7 @@ print("3. Heavy vehicle")
 
 choice = int(input("\nEnter vehicle type (1-3): "))
 hours = int(input("Enter parking duration in hours: "))
+vehicle_number = input("Enter vehicle number:")
 
 if choice == 1:
     vehicle_type = "Two-wheeler"
@@ -29,6 +30,7 @@ else:
     total_fee = rate * hours
 
     print("\nPARKING DETAILS")
+    print("vehicle_number:",vehicle_number)
     print("Vehicle Type:", vehicle_type)
     print("Parking Duration:", hours, "hours")
     print("Total Parking Fee: Rs.", total_fee)
